@@ -1,6 +1,6 @@
 # AtsFlix — Movie & TV Discovery
 
-![AtsFlix logo](./AtsFlix.png)
+![AtsFlix logo](./public/AtsFlix.png)
 
 AtsFlix is a responsive movie and television discovery application built with React, TypeScript and Vite. It uses The Movie Database (TMDB) API to display trending titles, popular and top-rated movies and TV shows, genre/language discovery, and title detail pages.
 
